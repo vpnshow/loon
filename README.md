@@ -6,12 +6,15 @@
 
 **Loon** 可以按域名、IP 等条件将请求交给指定的节点或策略组。已有分流规则时，可以只添加机场的节点订阅。第一次配置时，也可以直接使用服务商提供的 Loon 完整配置。
 
-| 核对项   | 说明                                                                     |
-| -------- | ------------------------------------------------------------------------ |
-| 平台     | 下文以 iPhone 和 iPad 为例，App Store 也提供 Apple TV 版                 |
-| 版本范围 | Mac 独立客户端目前处于邀请测试阶段，下载与激活按开发者说明操作           |
-| 导入格式 | 节点订阅加入当前配置，完整配置可一并载入策略组和规则                     |
-| 权限     | iPhone、iPad 首次连接需允许添加 VPN 配置，Mac 首次启动需允许系统网络扩展 |
+<a name="loon-get-subscription-url"></a>
+
+## 获取订阅地址
+
+登录机场用户中心，打开 **Loon** 对应的订阅入口。服务商给的是节点列表时，[添加节点订阅](#loon-add-node-subscription)；给的是带节点、策略组与规则的配置文件时，[导入完整配置](#loon-import-profile)。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
 
 <a name="loon-download"></a>
 
@@ -24,6 +27,13 @@ iPhone、iPad 和 Apple TV 版，由 Loon Lab Limited 发布。
 <img src="https://i.eoht.net/logo/loon.webp" alt="" width="28"> **Loon for Mac** · [查看 Mac 发行版](https://github.com/Loon0x00/Loon4Mac/releases)
 
 Mac 独立测试版，激活需要测试码。
+
+| 核对项   | 说明                                                                     |
+| -------- | ------------------------------------------------------------------------ |
+| 平台     | 下文以 iPhone 和 iPad 为例，App Store 也提供 Apple TV 版                 |
+| 版本范围 | Mac 独立客户端目前处于邀请测试阶段，下载与激活按开发者说明操作           |
+| 导入格式 | 节点订阅加入当前配置，完整配置可一并载入策略组和规则                     |
+| 权限     | iPhone、iPad 首次连接需允许添加 VPN 配置，Mac 首次启动需允许系统网络扩展 |
 
 使用 Mac 版时，先按开发者说明从 iOS 版申请测试码，再安装 Mac 版。[Loon 中文手册](https://nsloon.app/docs/intro/) · [Mac 测试说明](https://github.com/Loon0x00/Loon4Mac)
 
@@ -38,16 +48,6 @@ Loon 的 iPhone 和 iPad 版在中国大陆 App Store 暂未上架。用自己�
 <a name="loon-subscription-setup"></a>
 
 ## Loon 添加订阅教程
-
-<a name="loon-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场用户中心，找到 **Loon** 对应的订阅入口。服务商可能提供节点订阅，也可能提供带分流规则的完整配置。按实际拿到的链接选择下面一种方式。
 
 <a name="loon-add-node-subscription"></a>
 
